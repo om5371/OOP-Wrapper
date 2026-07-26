@@ -136,6 +136,4 @@ Contributions are welcome. You can improve this project by:
 
 ---
 
-## 📄 License
-
 This project is open-source and available under the MIT License.
