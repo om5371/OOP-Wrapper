@@ -1,5 +1,5 @@
-# 🏢 Employee Management System
- 
+# 📊 Employee Management System
+---
 ## 🎯 Objective: 
 
 To develop an interactive Employee Management System in Python that demonstrates core Object-Oriented Programming principles, including encapsulation, inheritance, and polymorphism, while offering a simple and efficient command-line interface for managing employee records.
