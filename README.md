@@ -143,5 +143,3 @@ Contributions are welcome. You can improve this project by:
 - or refactoring the structure.
 
 ---
-
-This project is open-source and available under the MIT License.
