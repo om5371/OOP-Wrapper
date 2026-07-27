@@ -37,14 +37,6 @@ graph TD;
 
 ---
 
-## 📁 Project Layout
-
-```text
-├── main.py       # Interactive menu-driven application
-├── models.py     # OOP classes: Person, Employee, Manager, Developer
-├── README.md     # Project documentation
-```
----
 ## 🖥️ Menu Preview
 
 ```text
